@@ -67,4 +67,4 @@ Currently a learning and experimentation project with future expansion planned.
 
 ## Author
 
-Built by a student deeply interested in AI engineering, intelligent systems, and building real-world projects from scratch.
+Built by a  11th grade student deeply interested in AI engineering, intelligent systems, and building real-world projects from scratch.
