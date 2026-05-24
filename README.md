@@ -48,16 +48,6 @@ This project represents an important step in my transition from learning program
 
 ---
 
-## Future Improvements
-
-* Better AI clip selection
-* Smarter summarization
-* Improved UI/UX
-* Real-time processing
-* Scalable backend architecture
-* Advanced recommendation logic
-
----
 
 ## Status
 
